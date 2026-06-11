@@ -1,0 +1,6 @@
+{
+  "name": "Void Wears Landing Page",
+  "description": "A stylish, modern landing page for a premium streetwear brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
